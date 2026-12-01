@@ -1,1 +1,33 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"food-delievery-app-f162c","appId":"1:622151902718:android:20627344ffa86657118caf","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"food-delievery-app-f162c","configurations":{"android":"1:622151902718:android:20627344ffa86657118caf","ios":"1:622151902718:ios:2e28a9318db3c1ee118caf","macos":"1:622151902718:ios:2e28a9318db3c1ee118caf","web":"1:622151902718:web:405ca3fc7c51ec7b118caf","windows":"1:622151902718:web:97b0fab8c2391f70118caf"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "food-delievery-app-f162c",
+          "appId": "1:622151902718:android:20627344ffa86657118caf",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "food-delievery-app-f162c",
+          "configurations": {
+            "android": "1:622151902718:android:20627344ffa86657118caf",
+            "ios": "1:622151902718:ios:2e28a9318db3c1ee118caf",
+            "macos": "1:622151902718:ios:2e28a9318db3c1ee118caf",
+            "web": "1:622151902718:web:405ca3fc7c51ec7b118caf",
+            "windows": "1:622151902718:web:97b0fab8c2391f70118caf"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
