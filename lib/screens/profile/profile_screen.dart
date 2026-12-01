@@ -75,8 +75,7 @@ class ProfileScreen extends StatelessWidget {
     final theme = Theme.of(context);
     final user = context.watch<AuthProvider>().user;
     final themeProvider = context.watch<ThemeProvider>();
-    final data = context.watch<UserDataProvider>();
-    final isAdmin = data.isAdmin;
+    final isAdmin = context.watch<UserDataProvider>().isAdmin;
     final name = (user?.displayName ?? '').trim();
 
     Widget tile(
@@ -146,11 +145,6 @@ class ProfileScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 2),
                   Text(user?.email ?? '', style: theme.textTheme.bodyMedium),
-                  const SizedBox(height: 4),
-                  Text(
-                    'DEBUG uid: ${data.uid} | admin: $isAdmin',
-                    style: const TextStyle(color: Colors.red, fontSize: 11),
-                  ),
                 ],
               ),
             ),
@@ -204,6 +198,23 @@ class ProfileScreen extends StatelessWidget {
                     Icons.logout_rounded,
                     'Logout',
                     () => context.read<AuthProvider>().signOut(),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 24),
+            FadeSlide(
+              delayMs: 240,
+              child: Column(
+                children: [
+                  Text('Swaad v1.0', style: theme.textTheme.bodySmall),
+                  const SizedBox(height: 4),
+                  Text(
+                    'Founder: Er. Saloni Verma',
+                    style: theme.textTheme.bodyMedium?.copyWith(
+                      color: AppColors.primary,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ],
               ),
