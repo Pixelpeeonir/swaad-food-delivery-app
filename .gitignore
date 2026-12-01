@@ -75,3 +75,5 @@ assets/images/icon_src.jpg
 assets/images/icon_backup.jpg
 
 android/build/
+
+.firebase/
