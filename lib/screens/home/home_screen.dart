@@ -11,6 +11,7 @@ import '../../utils/app_colors.dart';
 import '../../widgets/dish_card.dart';
 import '../../widgets/offer_banner.dart';
 import '../../widgets/trending_card.dart';
+import '../assistant/assistant_screen.dart';
 import '../profile/addresses_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -70,6 +71,15 @@ class _HomeScreenState extends State<HomeScreen> {
         : address.fullAddress;
 
     return Scaffold(
+      floatingActionButton: FloatingActionButton(
+        backgroundColor: AppColors.primary,
+        foregroundColor: Colors.white,
+        tooltip: 'Swaad Assistant',
+        onPressed: () => Navigator.of(
+          context,
+        ).push(MaterialPageRoute(builder: (_) => const AssistantScreen())),
+        child: const Icon(Icons.smart_toy_rounded),
+      ),
       body: SafeArea(
         child: CustomScrollView(
           physics: const BouncingScrollPhysics(),
@@ -264,6 +274,24 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                   ),
                 ),
+              SliverToBoxAdapter(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 4, 20, 90),
+                  child: Column(
+                    children: [
+                      Text('Swaad v1.0', style: theme.textTheme.bodySmall),
+                      const SizedBox(height: 4),
+                      Text(
+                        'Founder: Er. Saloni Verma',
+                        style: theme.textTheme.bodyMedium?.copyWith(
+                          color: AppColors.primary,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
             ],
           ],
         ),
